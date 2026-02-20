@@ -1,0 +1,20 @@
+{
+  "compilerOptions": {
+    "target": "ESNext",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "types": ["node"],
+    "strict": true,
+    "skipLibCheck": true,
+    "baseUrl": ".",
+    "jsx": "react-jsx",
+    "lib": ["ESNext", "DOM", "DOM.Iterable"],
+    "esModuleInterop": true
+  },
+  "include": [
+    "sst-env.d.ts",
+    "src/**/*.ts",
+    "web/**/*.ts",
+    "web/**/*.tsx"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "dependencies": {
+    "@aws-sdk/client-eventbridge": "^3.994.0",
+    "@aws-sdk/client-ses": "^3.994.0",
+    "sst": "^3.19.0",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/aws-lambda": "^8.10.160",
+    "@types/node": "^25.3.0",
+    "aws-sdk-client-mock": "^4.1.0",
+    "vitest": "^4.0.18"
+  }
+}
