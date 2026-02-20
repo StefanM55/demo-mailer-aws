@@ -19,6 +19,7 @@ jobs:
         run: npx vitest run
 
   deploy:
+    if: false # skip deployment but keep code as demonstration
     needs: test
     runs-on: ubuntu-latest
     steps:
